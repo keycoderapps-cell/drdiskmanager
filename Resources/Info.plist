@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- Updates (Sparkle). The feed is the appcast attached to the latest GitHub release.
+	     Placeholder: replace GITHUB_OWNER/GITHUB_REPO before the first release (scripts/release.sh checks). -->
+	<key>SUFeedURL</key>
+	<string>https://github.com/GITHUB_OWNER/GITHUB_REPO/releases/latest/download/appcast.xml</string>
+	<!-- Public half of the EdDSA key in the release machine's keychain (generate_keys). Updates not signed with it are rejected. -->
+	<key>SUPublicEDKey</key>
+	<string>t1wFyaFfEhhkicHTxVXMc9e9HKEsnOPuXf/V0DQYoqc=</string>
+	<key>SUEnableAutomaticChecks</key>
+	<true/>
+	<key>SUScheduledCheckInterval</key>
+	<integer>86400</integer>
+	<!-- No system profile or usage data is sent with update checks. -->
+	<key>SUEnableSystemProfiling</key>
+	<false/>
+</dict>
+</plist>
